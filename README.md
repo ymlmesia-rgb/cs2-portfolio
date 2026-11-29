@@ -34,4 +34,4 @@ https://github.com/ymlmesia-rgb/cs2-portfolio/blob/main/q2/Programming_Exercises
 
 https://github.com/ymlmesia-rgb/cs2-portfolio/blob/main/q2/Programming_Exercises-2_Travel-Destination-Manager_Exercise%232_11-20-26.py
 
->[Programming Exercise 3](q2/Programming_Exercises-3_Problem#1) and [Programming Exercise 3](q2/Programming_Exercises-3_Problem#2)
+>[Programming Exercise 3](q2/Programming_Exercises-3_Problem#1.py) and [Programming Exercise 3](q2/Programming_Exercises-3_Problem#2)
